@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Background Color</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Select Background Color</h2>
+        <div class="color-options">
+            <button class="color-btn" data-color="#000000" style="background-color: #000000;" title="Black"></button>
+            <button class="color-btn" data-color="#ffffff" style="background-color: #ffffff; border: 1px solid #ccc;" title="White"></button>
+            <button class="color-btn" data-color="#ffff00" style="background-color: #ffff00;" title="Yellow"></button>
+            <button class="color-btn" data-color="#00aa00" style="background-color: #00aa00;" title="Green"></button>
+            <button class="color-btn" data-color="#800080" style="background-color: #800080;" title="Purple"></button>
+        </div>
+        <button id="reset-btn" class="reset-btn">Reset Color</button>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

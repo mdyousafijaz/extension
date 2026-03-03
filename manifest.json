@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Background Color Changer",
+  "version": "1.0",
+  "description": "Easily change the background color of any website to black, white, yellow, green, or purple.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Change Background Color"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
